@@ -729,6 +729,18 @@ main { width: min(96%, 1560px); }
 @media(max-width:680px) {
   .cinematic-opening .time-strip .ticks span:nth-child(3) { transform: translateX(-120%); }
 }
+/* Let visitors on the app's narrow preview see the live work immediately. */
+@media(max-width:680px) {
+  .cinematic-opening { display:grid; grid-template-columns:minmax(0,1fr) minmax(88px,.62fr); }
+  .cinematic-opening .opening-head { display:contents; }
+  .cinematic-opening .opening-head .title-label { grid-column:1/-1; grid-row:1; padding:12px 14px 13px; }
+  .cinematic-opening .theatre { grid-column:1/-1; grid-row:2; }
+  .cinematic-opening .opening-head .case-selector { grid-column:1/-1; grid-row:3; padding:11px 14px 7px; border-top:1px solid #71877544; }
+  .cinematic-opening .opening-head .case-top { grid-column:1; grid-row:4; padding:9px 8px 9px 14px; }
+  .cinematic-opening .opening-head .live-budget { grid-column:2; grid-row:4; padding:9px 14px 9px 4px; }
+  .cinematic-opening .time-strip { grid-column:1/-1; grid-row:5; }
+  .cinematic-opening .case-panel { grid-column:1/-1; grid-row:6; }
+}
 </style>
 <!-- Three.js license
 The MIT License
